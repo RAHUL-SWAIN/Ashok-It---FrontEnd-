@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <h1>Heading 1</h1>
+    <script>
+        // const heading1= document.getElementsByTagName("h1")[0];
+        // heading1.innerHTML="Rahul";
+
+        // const arr = ["Apple" , 100.33,{l:3},true]
+
+        // let a = 5 ;
+
+        // console.log(arr[1])
+       
+        // (Q) To UNlock a phone --> write a programme
+//--------------user input 
+
+// (Q) You should able to send Money in payment app , only if you have enough balance account  & upi pin correct
+
+
+        const realpassword = 1234;
+        function unlock(enterpassword){
+            if(enterpassword===realpassword){
+                console.log("Phone Unlocked");
+            }else{
+                console.log("incorrect Password - Try again ");
+            }
+        };        
+       let enterpassword = parseInt(prompt("Enter Password"));
+       unlock(enterpassword);
+
+
+
+
+
+        // const userAccount = {balance : 1000, upipin : '1234'};
+
+        // function sendMoney(amount , upipin){
+        //     if(upipin !== userAccount.upipin){
+        //         console.log("Incorrect Pin")
+
+        //     }else if(amount > userAccount.balance){
+        //         console.log("insufficent balance")
+        //     }else if(userAccount.balance -= amount){
+        //         console.log(`Payment Successful Amount RS.${amount} deducted . Remainig balance : Rs. ${userAccount.balance}`)
+        //     }
+        // };
+
+        // let amountToSend = 450;
+        // let enterUpiPin = '1234';
+
+        // sendMoney(amountToSend , enterUpiPin);
+
+
+
+    //         const amount = 1000;
+    //         const upipin = 1234;
+
+    //     function SendMoney(){
+    //         if(amount > enteramount && upipin == enterupipin){
+    //             alert(`Payment Successful and upi pin Correct `)
+    //         }else if(amount < enteramount && upipin==enterupipin ){
+    //             alert(`Insufficent Balance`)
+    //         }else if(amount > enteramount && upipin !==enterupipin){
+    //             alert(`Incorrect Pin`)
+    //         }else{
+    //             alert (`something Error`)
+    //         }
+    //     };
+
+    // let enteramount = parseInt(prompt("Enter Amount ")) ;
+    // let enterupipin = parseInt(prompt("Enter UPI Pin"));
+
+    // SendMoney(enteramount , enterupipin)
+
+
+</script>
+</body>
+</html>
